@@ -190,9 +190,6 @@ class PrivacyAPI:
 
         return None
 
-
-# ─── Rotas ────────────────────────────────────────────────────────────────────
-
 @app.route('/login', methods=['POST', 'OPTIONS'])
 def api_login():
     if request.method == 'OPTIONS':
